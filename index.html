@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>This was Cybex</title>
+  <meta name="description" content="254,450 mensajes. 819 personas. Un servidor de Discord de hacking ético en español que ya no existe. Esta es su historia.">
+  <meta name="keywords" content="Cybex, ciberseguridad, hacking ético, comunidad, Discord, CTF, pentesting, infosec, español, hispanohablante">
+  <meta name="author" content="tkt">
+  <meta name="theme-color" content="#00ff41">
+  <link rel="canonical" href="https://thiswascybex.github.io/">
+
+  <!-- Open Graph (Discord, Facebook, LinkedIn, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thiswascybex.github.io/">
+  <meta property="og:title" content="This was Cybex">
+  <meta property="og:description" content="254,450 mensajes. 819 personas. Un servidor de Discord de hacking ético en español que ya no existe. Esta es su historia.">
+  <meta property="og:image" content="https://thiswascybex.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="This was Cybex: terminal hacker con estadísticas de la comunidad Cybex">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="This was Cybex">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="This was Cybex">
+  <meta name="twitter:description" content="254,450 mensajes. 819 personas. Un servidor de Discord de hacking ético en español que ya no existe. Esta es su historia.">
+  <meta name="twitter:image" content="https://thiswascybex.github.io/og-image.png">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <div class="nav-brand">&gt;_ <span>this_was_cybex</span></div>
+    <div class="nav-links">
+      <a href="#ch00"><span class="nav-hex">0x00</span><span class="nav-label">Prólogo</span></a>
+<a href="#ch01"><span class="nav-hex">0x01</span><span class="nav-label">Génesis</span></a>
+<a href="#ch02"><span class="nav-hex">0x02</span><span class="nav-label">Reglas</span></a>
+<a href="#ch03"><span class="nav-hex">0x03</span><span class="nav-label">Arquitectura</span></a>
+<a href="#ch04"><span class="nav-hex">0x04</span><span class="nav-label">Personajes</span></a>
+<a href="#ch05"><span class="nav-hex">0x05</span><span class="nav-label">Actividad</span></a>
+<a href="#ch06"><span class="nav-hex">0x06</span><span class="nav-label">Eventos</span></a>
+<a href="#ch07"><span class="nav-hex">0x07</span><span class="nav-label">Conocimiento</span></a>
+<a href="#ch08"><span class="nav-hex">0x08</span><span class="nav-label">Lado Humano</span></a>
+<a href="#ch09"><span class="nav-hex">0x09</span><span class="nav-label">Roles</span></a>
+<a href="#ch0a"><span class="nav-hex">0x0A</span><span class="nav-label">Moderación</span></a>
+<a href="#ch0b"><span class="nav-hex">0x0B</span><span class="nav-label">Declive</span></a>
+<a href="#ch0c"><span class="nav-hex">0x0C</span><span class="nav-label">Lecciones</span></a>
+<a href="#ch0d"><span class="nav-hex">0x0D</span><span class="nav-label">Epílogo</span></a>
+<a href="#annexes"><span class="nav-hex">0xA0</span><span class="nav-label">Anexos</span></a>
+    </div>
+    <button class="hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav">
+    <a href="#ch00"><span class="nav-hex">0x00</span> Prólogo</a>
+<a href="#ch01"><span class="nav-hex">0x01</span> Génesis</a>
+<a href="#ch02"><span class="nav-hex">0x02</span> Reglas</a>
+<a href="#ch03"><span class="nav-hex">0x03</span> Arquitectura</a>
+<a href="#ch04"><span class="nav-hex">0x04</span> Personajes</a>
+<a href="#ch05"><span class="nav-hex">0x05</span> Actividad</a>
+<a href="#ch06"><span class="nav-hex">0x06</span> Eventos</a>
+<a href="#ch07"><span class="nav-hex">0x07</span> Conocimiento</a>
+<a href="#ch08"><span class="nav-hex">0x08</span> Lado Humano</a>
+<a href="#ch09"><span class="nav-hex">0x09</span> Roles</a>
+<a href="#ch0a"><span class="nav-hex">0x0A</span> Moderación</a>
+<a href="#ch0b"><span class="nav-hex">0x0B</span> Declive</a>
+<a href="#ch0c"><span class="nav-hex">0x0C</span> Lecciones</a>
+<a href="#ch0d"><span class="nav-hex">0x0D</span> Epílogo</a>
+<a href="#annexes"><span class="nav-hex">0xA0</span> Anexos</a>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-container">
+
+    <!-- Hero -->
+    <div class="terminal">
+      <div class="terminal-bar">
+        <div class="terminal-bar-left">&gt;_</div>
+        <div class="terminal-bar-right">
+          <span>_</span>
+          <span>x</span>
+        </div>
+      </div>
+      <div class="terminal-body">
+        <div class="hero">
+          <pre class="hero-ascii">
+*----------------------------------------------------*
+|                                                    |
+|           T H I S   W A S   C Y B E X             |
+|                                                    |
+*----------------------------------------------------*</pre>
+          <p class="hero-subtitle">Autopsia de una comunidad de ciberseguridad hispanohablante (2018–2023)</p>
+          <p class="hero-stats">254,450 mensajes <span>·</span> 819 usuarios <span>·</span> 62 canales <span>·</span> 2018–2023</p>
+          <p class="hero-author">por tkt y toda la comunidad</p>
+          <p class="hero-prompt">root@cybex:~$ cat historia.txt<span class="cursor"></span></p>
+        </div>
+
+        <!-- TOC -->
+        <div class="toc">
+          <div class="toc-title">// tabla de contenidos</div>
+          <ul class="toc-list">
+            <li><a href="#ch00"><span class="toc-hex">0x00</span>Prólogo</a></li>
+<li><a href="#ch01"><span class="toc-hex">0x01</span>Génesis</a></li>
+<li><a href="#ch02"><span class="toc-hex">0x02</span>Reglas</a></li>
+<li><a href="#ch03"><span class="toc-hex">0x03</span>Arquitectura</a></li>
+<li><a href="#ch04"><span class="toc-hex">0x04</span>Personajes</a></li>
+<li><a href="#ch05"><span class="toc-hex">0x05</span>Actividad</a></li>
+<li><a href="#ch06"><span class="toc-hex">0x06</span>Eventos</a></li>
+<li><a href="#ch07"><span class="toc-hex">0x07</span>Conocimiento</a></li>
+<li><a href="#ch08"><span class="toc-hex">0x08</span>Lado Humano</a></li>
+<li><a href="#ch09"><span class="toc-hex">0x09</span>Roles</a></li>
+<li><a href="#ch0a"><span class="toc-hex">0x0A</span>Moderación</a></li>
+<li><a href="#ch0b"><span class="toc-hex">0x0B</span>Declive</a></li>
+<li><a href="#ch0c"><span class="toc-hex">0x0C</span>Lecciones</a></li>
+<li><a href="#ch0d"><span class="toc-hex">0x0D</span>Epílogo</a></li>
+<li><a href="#annexes"><span class="toc-hex">0xA0</span>Anexos</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chapters -->
+    
+<section class="chapter" id="ch00">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x00</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">Prólogo: antes de que empieces a leer esto</span>
+  </div>
+
+  <p class="body-text">Hay 270 megabytes de HTML en una carpeta. Sesenta y cinco archivos exportados de Discord. Dentro hay cinco años de una comunidad que empezó siendo cuatro colegas en un Discord vacío y donde mucha gente aprendió cosas, hizo amigos, y dio sus primeros pasos en ciberseguridad.</p>
+
+  <p class="body-text">Los números fríos: 254,450 mensajes humanos. 819 personas que escribieron al menos un mensaje. Más de 2.000 miembros registrados en el servidor según Discord. 62 canales cubriendo desde pentesting hasta lockpicking, desde CTFs hasta Krunker.io. Desde aquel 19/10/2018 hasta el último mensaje registrado el 11/07/2026.</p>
+
+  <p class="body-text">Cybex era un servidor de Discord en español sobre ciberseguridad, creado por un chaval que estaba aprendiendo, sin dinero, sin empresa detrás, sin nada excepto ganas. Esta web intenta documentar qué pasó ahí dentro.</p>
+
+  <p class="body-text">Hay gente que hoy trabaja en ciberseguridad que dio sus primeros pasos aquí. Gente cuyo OSCP empezó con una pregunta en #general sobre cómo instalar Kali.</p>
+
+  <p class="body-text">Entre las tablas y estadísticas, esta web intenta contar lo que pasó de verdad: las noches resolviendo máquinas de HTB en voz, Marduk en Krunker, las camisetas de la RootedCON, s4vitar montando un CTF con 300 competidores en pleno COVID, shivatisho recomendando labs de PortSwigger a la una de la mañana.</p>
+
+  <p class="body-text">El tono es el mismo que se usaba en el servidor: directo, con anglicismos técnicos donde toca.</p>
+
+  <p class="body-text">Si estuviste en Cybex, esto es para ti. Si no estuviste, ojalá te sirva para entender qué pasa cuando juntas a gente apasionada en un canal de Discord y les das libertad para aprender juntos.</p>
+
+  <p class="body-text">Una nota metodológica: los datos de este análisis provienen de 65 archivos HTML exportados con DiscordChatExporter. Se han parseado 301.045 mensajes totales, de los cuales 254,450 son de humanos (el resto son bots: MEE6, Dank Memer, Rythm, The Hacker News, Blog de Cybex, Hack The Box). Los 819 usuarios únicos que escribieron al menos un mensaje representan una fracción de los más de 2.000 miembros registrados. Muchos entraban al servidor, leían, y nunca escribían. Los lurkers, en el argot de comunidades online.</p>
+
+  <p class="body-text">Cybex vive. Al menos en esta web.</p>
+</section>
+<section class="chapter" id="ch01">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x01</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">Génesis: octubre de 2018</span>
+  </div>
+
+  <p class="body-text">El 19 de octubre de 2018, a las 15:30 hora española, alguien escribió &quot;Si&quot; en un canal de Discord vacío. Ese fue el primer mensaje de Cybex. No fue un manifiesto grandilocuente ni una declaración de intenciones. Fue un &quot;Si&quot;, probablemente la respuesta a un &quot;¿funciona esto?&quot; que se perdió en algún mensaje de sistema que Discord no exporta.</p>
+
+  <p class="body-text">Y a las 15:30, tkt respondió: &quot;Perfecto&quot;. Así nació Cybex. Sin fanfarrias, sin press release, sin hilo en Twitter. Dos personas comprobando que un servidor de Discord existía. Dos personas comprobando que un servidor de Discord existía. Así empezó algo que llegaría a tener más de 2.000 miembros.</p>
+
+  <h3 class="sub-heading">Los primeros mensajes</h3>
+  <p class="body-text">Voy a dejar que los mensajes hablen por sí mismos, porque revelan el ADN de la comunidad desde el primer día:</p>
+  <div class="quote"><div class="quote-text">&laquo;Si&raquo;</div><div class="quote-attr"> — Deleted User, 19/10/2018 15:30</div></div><div class="quote"><div class="quote-text">&laquo;Perfecto&raquo;</div><div class="quote-attr"> — tkt, 19/10/2018 15:30</div></div><div class="quote"><div class="quote-text">&laquo;hola&raquo;</div><div class="quote-attr"> — Deleted User, 19/10/2018 18:58</div></div><div class="quote"><div class="quote-text">&laquo;buenas tardes&raquo;</div><div class="quote-attr"> — Deleted User, 19/10/2018 18:58</div></div><div class="quote"><div class="quote-text">&laquo;Buenas tardes&raquo;</div><div class="quote-attr"> — Deleted User, 19/10/2018 22:18</div></div><div class="quote"><div class="quote-text">&laquo;Que es esto&raquo;</div><div class="quote-attr"> — kheaBro (El músico de Cybex), 19/10/2018 22:19</div></div><div class="quote"><div class="quote-text">&laquo;Me cago en cristo&raquo;</div><div class="quote-attr"> — kheaBro (El músico de Cybex), 19/10/2018 22:19</div></div><div class="quote"><div class="quote-text">&laquo;Esto es para ethical hacking&raquo;</div><div class="quote-attr"> — Deleted User, 19/10/2018 22:19</div></div><div class="quote"><div class="quote-text">&laquo;Esta en proceso&raquo;</div><div class="quote-attr"> — Deleted User, 19/10/2018 22:19</div></div><div class="quote"><div class="quote-text">&laquo;vamos a hacer un blogspot para cosas que se vayan descubriendo&raquo;</div><div class="quote-attr"> — Deleted User, 19/10/2018 22:19</div></div><div class="quote"><div class="quote-text">&laquo;Me parece buena idea.&raquo;</div><div class="quote-attr"> — Deleted User, 19/10/2018 22:19</div></div><div class="quote"><div class="quote-text">&laquo;Va a estar dpm&raquo;</div><div class="quote-attr"> — Deleted User, 19/10/2018 22:19</div></div>
+
+  <p class="body-text">Las primeras horas ya revelan el ADN de lo que vendría. kheaBro (&quot;El músico de Cybex&quot;) aparece ese mismo 19 de octubre con un elegante &quot;Me cago en cristo&quot; como primer aporte intelectual, seguido de la pregunta obvia: &quot;Que es esto&quot;. Es el tipo de entrada que en cualquier comunidad corporativa habría merecido un warning. En Cybex, fue el primer ladrillo de una amistad que duraría años.</p>
+
+  <p class="body-text">Deleted User (que acumularía más de 41.000 mensajes a lo largo de los años antes de borrar su cuenta) explica que &quot;Esto es para ethical hacking&quot; y que &quot;Esta en proceso&quot;. La descripción más honesta de lo que era Cybex en ese momento: un proyecto inacabado sobre hacking ético.</p>
+
+  <p class="body-text">Deleted User menciona algo que muchos no esperarían como primer proyecto de un servidor de hacking: &quot;Una cosa que siempre he querido hacer con más gente y solo hice uno por mi cuenta es descubrir y desenmascarar pedofilos pederastas y acosadores&quot;. Desde el minuto cero, la idea no era solo técnica. Había una motivación de hacer algo con impacto.</p>
+
+  <p class="body-text">Octubre de 2018 dejó un total de 2,035 mensajes. No son muchos. El año 2018 cerraría con 2,599 mensajes en total, un arranque modesto. En julio de 2020, el mes más activo de la historia de Cybex, se escribieron 46,086 mensajes. En un solo mes, casi veinte veces lo que todo 2018.</p>
+
+  <h3 class="sub-heading">Los fundadores</h3>
+  <p class="body-text">¿Quiénes estaban ahí el día uno? tkt, que tuvo la idea y creó el servidor. La idea nació de una frustración simple: no había un buen sitio en español para aprender ciberseguridad con gente que estuviera en la misma situación. Los foros en inglés eran abundantes, pero la barrera del idioma era real para mucha gente empezando.</p>
+
+  <p class="body-text">Deleted User fue el primer interlocutor. kheaBro apareció ese mismo 19 de octubre. Y pronto se sumarían shivatisho y TNT/Giygas, que llevarían buena parte del peso técnico y organizativo durante los primeros meses.</p>
+
+  <p class="body-text">shivatisho en particular fue clave. Ya en febrero de 2019 inauguraba el canal de anuncios con un &quot;Buenas! Aqui empieza el canal de anuncios del servidor!&quot; y organizaba el primer streaming de root-me en directo por Twitch. TNT/Giygas, por su parte, proponía en marzo de 2019 montar un VPS con un chat vulnerable para que la gente buscara fallos. El primer evento técnico de Cybex, mucho antes de que se llamara &quot;CybexCTF&quot;.</p>
+
+  <p class="body-text">La idea era simple: un sitio en español para aprender hacking ético. En aquel momento no había muchas comunidades así en castellano, y funcionó.</p>
+
+  <h3 class="sub-heading">El crecimiento: de 0 a 500</h3>
+  <p class="body-text">El crecimiento de los primeros meses fue lento pero constante. Discord no tiene un mecanismo de descubrimiento orgánico: la gente no encuentra servidores por búsqueda, los encuentra porque alguien les pasa el enlace. Cada nuevo miembro de Cybex era alguien a quien otro miembro había invitado, o alguien que había visto el enlace en Twitter, en un foro, o en una conversación.</p>
+
+  <p class="body-text">Este crecimiento orgánico tenía una ventaja enorme: filtro de calidad natural. La gente que llegaba a Cybex llegaba porque alguien de confianza se lo había recomendado, no porque un algoritmo lo había sugerido. Esto mantenía la proporción de gente genuinamente interesada alta, y la de trolls y spammers baja.</p>
+
+  <p class="body-text">Para abril de 2020, tkt anunció los 500 miembros. Para junio, 1.000. El salto de 500 a 1.000 en dos meses (durante el pico del COVID) fue el pico de crecimiento, y también el inicio de un problema: ¿cómo mantener la calidad de la comunidad cuando el tamaño se duplica en 8 semanas?</p>
+</section>
+<section class="chapter" id="ch02">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x02</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">Las reglas: el ADN de Cybex</span>
+  </div>
+
+  <p class="body-text">Diez reglas. Eso es todo lo que hacía falta para mantener una comunidad de más de 2.000 personas durante años. Ni un código de conducta de 47 páginas como los que abundan en proyectos de GitHub, ni un comité de ética con reuniones trimestrales, ni un sistema de puntos y penalizaciones gamificado. Diez reglas escritas por tkt que dicen bastante sobre cómo funcionaba Cybex.</p>
+
+  <p class="body-text">Las reglas se publicaron en el canal #normas, un canal de solo lectura donde tkt puso las reglas. No eran sugerencias: eran las reglas del juego, y quien no las aceptara, podía irse.</p>
+
+  <h3 class="sub-heading">Las 10 reglas de Cybex</h3>
+  <div class="rule-block"><div class="rule-title">1) Respeto por los demás</div><div class="rule-body">Respeta los sentimientos de las personas. Incluso si no significa nada para ti, podría significar todo para ellos. Respeta las diferencias para evitar la discriminación (ya sea discapacidad, nacionalidad, género, idioma, religión, creencias, estado civil, edad, orientación sexual, origen étnico, origen racial o cualquier otro estado).</div></div>
+<div class="rule-block"><div class="rule-title">2) No hagas nada ilegal</div><div class="rule-body">Este servidor trata exclusivamente la temática de Hacking Ético y diferencia claramente un HACKER de un CIBERDELINCUENTE. Los Black Hats no son bienvenidos en este servidor. Acciones tales como tráfico de tarjetas de crédito (carding), publicación de información privada (doxing), hacking/recuperación de redes sociales, defacements, suplantaciones de identidad o similares serán castigadas con una expulsión permanente. Inclusive hablar del tema puede ser sancionable.</div></div>
+<div class="rule-block"><div class="rule-title">3) No pidas ayuda para lo que puedas hacer solo</div><div class="rule-body">Investiga primero en Internet acerca del tema que te causa dudas. Google es tu mejor amigo. Si te enfrentas a un gran problema emplea el algoritmo &quot;Divide y vencerás&quot;, que consiste en dividir un problema grande en partes más simples tantas veces como sea necesario. Además, si ayudas al resto de usuarios es muy probable que ellos también quieran ayudarte.</div></div>
+<div class="rule-block"><div class="rule-title">4) Cada cosa en su lugar</div><div class="rule-body">El servidor está estructurado en canales de diversas temáticas para que todo esté ordenado y fácil de acceder. Utiliza cada canal apropiadamente. PD: En #aportaciones- no se puede chatear, solo compartir aportes acompañados de un título descriptivo en español.</div></div>
+<div class="rule-block"><div class="rule-title">5) SPAM sí, pero sin fines de lucro</div><div class="rule-body">Estamos abiertos a que compartas todo el contenido que vayas generando o encontrando por Internet, siempre y cuando no se espere obtener a cambio un beneficio principalmente económico.</div></div>
+<div class="rule-block"><div class="rule-title">6) No Spoilers</div><div class="rule-body">No se pueden compartir flags y/o writeups de máquinas/retos que no lo permitan, de plataformas de CTFs tales como HTB, PentesterLab...</div></div>
+<div class="rule-block"><div class="rule-title">7) Nada de enlaces o programas maliciosos</div><div class="rule-body">No se permite el uso de enlaces acortados (ej.: IP Loggers). Además, no se pueden enviar enlaces o software malicioso que puedan perjudicar a los usuarios del servidor. Al compartir programas es recomendable adjuntar el GitHub / GitLab para que el código fuente sea accesible en todo momento.</div></div>
+<div class="rule-block"><div class="rule-title">8) Contenido para adultos NSFW prohibido</div><div class="rule-body">Queda permanentemente prohibido publicar o mostrar contenido para adultos ya sea de carácter sexual, violento, etc.</div></div>
+<div class="rule-block"><div class="rule-title">9) No enviar ni solicitar contenido con Copyright</div><div class="rule-body">Todo el material que esté protegido bajo Copyright no puede ser enviado ni solicitado para evitar problemas relacionados con piratería.</div></div>
+<div class="rule-block"><div class="rule-title">10) Respetar los Términos de servicio de Discord</div><div class="rule-body">Para mantener un servidor seguro para todos es necesario seguir la normativa de Discord. Recomendación final de concienciación: En el mundo del hacking hay muchas personas que quieren hacer el mal con datos personales y por esta razón es mejor no dar detalles acerca de la vida privada de cada uno.</div></div>
+
+  <h3 class="sub-heading">Lo que las reglas dicen de Cybex</h3>
+  <p class="body-text">La regla número 2 definió el carácter del servidor. La distinción entre HACKER y CIBERDELINCUENTE no era decorativa. Era una línea roja real. En un mundo donde muchas comunidades de &quot;hacking&quot; en español eran en realidad foros de carding, doxing y venta de cuentas robadas, Cybex se plantó y dijo: aquí no. Los Black Hats no son bienvenidos. Punto. Cero tolerancia.</p>
+
+  <p class="body-text">Esta regla atrajo a un tipo específico de persona: gente que quería aprender hacking para trabajar en seguridad, no para robar cuentas de Instagram. Y esa autoselección fue la base de todo lo bueno que vino después. Cuando filtras la toxicidad desde la puerta, no necesitas moderación agresiva dentro.</p>
+
+  <p class="body-text">La regla 3 es pura filosofía de aprendizaje: &quot;Divide y vencerás&quot;. No es un eslogan vacío: es literalmente el algoritmo que se le pedía a la gente que aplicara antes de preguntar. &quot;Google es tu mejor amigo&quot; suena a cliché, pero en una comunidad de aprendizaje ayuda a que la gente aprenda a buscar por su cuenta.</p>
+
+  <p class="body-text">La regla 5 es directa: &quot;SPAM sí, pero sin fines de lucro&quot;. Comparte todo lo que quieras (tu blog, tu canal de YouTube, tu tool) mientras no vengas a vendernos nada. Esta regla protegió a Cybex de convertirse en un tablón de anuncios de cursos y consultoras.</p>
+
+  <p class="body-text">La regla 6 (No Spoilers) parece menor, pero tenía sentido en un servidor de CTFs. Si alguien publica la flag de una máquina que llevas horas intentando, jode. En un servidor donde la gente se pasaba horas resolviendo máquinas de HackTheBox, compartir una flag era motivo de enfado.</p>
+
+  <p class="body-text">La recomendación final, &quot;es mejor no dar detalles acerca de la vida privada de cada uno&quot;, es un recordatorio práctico de OPSEC. Sentido común en una comunidad donde la gente hablaba de hacking todos los días.</p>
+
+  <h3 class="sub-heading">Reglas que no estaban escritas</h3>
+  <ul class="bullet-list"><li>Ayuda antes de juzgar. Cuando alguien hacía una pregunta básica en #general, la respuesta esperada era ayudar, no burlarse. El tono &quot;RTFM&quot; tan común en foros de Linux estaba implícitamente prohibido.</li><li>No presumas, demuestra. Cybex valoraba a los que hacían cosas (resolvían máquinas, creaban herramientas, montaban eventos) por encima de los que hablaban de cosas.</li><li>El servidor no es un servicio, es de todos. Esta mentalidad de propiedad colectiva era lo que hacía que la gente propusiera ideas, creara retos para los CTFs, y contribuyera sin que nadie se lo pidiera.</li></ul>
+
+  <p class="body-text">Las 10 reglas más las normas no escritas venían a decir: somos hackers éticos, no delincuentes. Aprende por ti mismo antes de preguntar, pero no tengas miedo de preguntar. Comparte sin ánimo de lucro. Respeta a los demás. Cuida tu privacidad. Contribuye. Si estás de acuerdo, bienvenido. Si no, la puerta está ahí.</p>
+</section>
+<section class="chapter" id="ch03">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x03</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">La arquitectura: 65 canales, un ecosistema</span>
+  </div>
+
+  <p class="body-text">65 canales. No 5, no 10, sesenta y cinco. Es un número que puede parecer excesivo para un servidor de Discord, y probablemente lo era. Pero cada canal reflejaba un interés de la gente.</p>
+
+  <p class="body-text">La arquitectura del servidor evolucionó orgánicamente. No se diseñó en una pizarra ni se planificó en un documento de Notion. Cada canal nació de una necesidad real: alguien pedía un espacio para hablar de un tema, y se creaba. La reestructuración de noviembre de 2019 (anunciada por TNT/Giygas y Deleted User) fue el único intento serio de ordenar el caos.</p>
+
+  <h3 class="sub-heading">Categorías del servidor</h3>
+  <div class="table-wrapper"><table><thead><tr><th>Categoría</th><th>Mensajes</th></tr></thead><tbody><tr><td>Canales de chat</td><td>104,670</td></tr><tr><td>Tematicas</td><td>32,377</td></tr><tr><td>Canales informativos</td><td>13,816</td></tr><tr><td>concursos _ eventos</td><td>225</td></tr><tr><td>Canales de voz</td><td>34</td></tr><tr><td>solicitudes</td><td>12</td></tr><tr><td>CYBEXCTF</td><td>0</td></tr></tbody></table></div>
+
+  <h3 class="sub-heading">Ranking de canales por actividad</h3>
+  <div class="table-wrapper"><table><thead><tr><th>Canal</th><th>Categoría</th><th>Mensajes</th></tr></thead><tbody><tr><td>#cybexplay</td><td>Canales de chat</td><td>56,664</td></tr><tr><td>#comandos-bot</td><td>Canales de chat</td><td>22,319</td></tr><tr><td>#noticias</td><td>Canales informativos</td><td>9,236</td></tr><tr><td>#offtopic</td><td>Canales de chat</td><td>8,470</td></tr><tr><td>#programacion</td><td>Tematicas</td><td>5,180</td></tr><tr><td>#pentesting</td><td>Tematicas</td><td>4,664</td></tr><tr><td>#bienvenida</td><td>Canales informativos</td><td>4,201</td></tr><tr><td>#aportaciones</td><td>Canales de chat</td><td>4,171</td></tr><tr><td>#memes-infosec</td><td>Canales de chat</td><td>3,536</td></tr><tr><td>#hardware</td><td>Tematicas</td><td>3,047</td></tr><tr><td>#cybexctf</td><td>Canales de chat</td><td>2,960</td></tr><tr><td>#ctf</td><td>Canales de chat</td><td>2,921</td></tr><tr><td>#networking</td><td>Tematicas</td><td>2,740</td></tr><tr><td>#web</td><td>Tematicas</td><td>2,341</td></tr><tr><td>#bounties</td><td>Tematicas</td><td>2,122</td></tr><tr><td>#rootedcon</td><td>Canales de chat</td><td>1,491</td></tr><tr><td>#otros</td><td>Tematicas</td><td>1,412</td></tr><tr><td>#criptografia</td><td>Tematicas</td><td>1,348</td></tr><tr><td>#reversing</td><td>Tematicas</td><td>1,115</td></tr><tr><td>#osint</td><td>Tematicas</td><td>1,051</td></tr><tr><td>#criptomonedas</td><td>Tematicas</td><td>945</td></tr><tr><td>#ideas-cybexianas</td><td>Canales de chat</td><td>927</td></tr><tr><td>#red-team</td><td>Tematicas</td><td>851</td></tr><tr><td>#certificaciones</td><td>Tematicas</td><td>806</td></tr><tr><td>#anonimato-y-privacidad</td><td>Tematicas</td><td>799</td></tr></tbody></table></div>
+
+  <h3 class="sub-heading">Lo que los números revelan</h3>
+  <p class="body-text">El canal #general domina con 56,664 mensajes. Es lógico: es el punto de encuentro natural, el bar de la comunidad, donde todo el mundo pasa aunque tenga su canal temático favorito.</p>
+  <p class="body-text">#cybexplay sorprende con 56,664 mensajes. Un canal de gaming en un servidor de ciberseguridad, con más actividad que todos los canales temáticos combinados. Cybex no era solo un servidor de hacking. Era un grupo de amigos que además hackeaba.</p>
+  <p class="body-text">#comandos-bot con 22,319 mensajes revela otro aspecto de la comunidad: la gente jugaba con los bots de Discord (Dank Memer, MEE6) como actividad social. Era pegamento social.</p>
+
+  <p class="body-text">Los canales temáticos muestran una distribución que refleja los intereses reales de la comunidad hispanohablante de ciberseguridad: #pentesting y #programacion lideran, seguidos de #hardware, #web y #networking.</p>
+
+  <p class="body-text">#aportaciones merece mención especial: con más de 4.000 mensajes, era un canal curado donde solo se podía compartir recursos con un título descriptivo. Sin chat, sin ruido. Era la biblioteca de Cybex, y tkt era el principal contribuidor con más de 1.200 aportes.</p>
+
+  <p class="body-text">Una reflexión sobre los 65 canales: eran demasiados. La mitad tenía menos de 500 mensajes en toda su existencia. Habría sido mejor tener 20 canales activos que 65 canales donde 40 estaban muertos. Es una lección para cualquiera que monte una comunidad: menos canales, más concentración.</p>
+
+  <p class="body-text">Pero también hay una lectura más generosa: los 65 canales eran un menú, no una obligación. Si te interesaba el lockpicking, ahí estaba el canal esperándote. Si no, lo ignorabas.</p>
+</section>
+<section class="chapter" id="ch04">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x04</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">Los personajes: quiénes hicieron Cybex</span>
+  </div>
+
+  <p class="body-text">Una comunidad no son canales ni reglas: son personas. Cybex juntó a gente que no te esperas encontrar en un Discord.</p>
+
+  <p class="body-text">Lo que tenían en común era que echaban una mano sin esperar nada a cambio. Resolvían dudas a las 2 de la mañana, montaban CTFs en su tiempo libre.</p>
+
+  <h3 class="sub-heading">Top 15 contribuidores por mensajes</h3>
+  <div class="table-wrapper"><table><thead><tr><th>#</th><th>Usuario</th><th>Mensajes</th><th>Canales principales</th></tr></thead><tbody><tr><td>1</td><td>Deleted User</td><td>41,682</td><td>#general, #cybexplay</td></tr><tr><td>2</td><td>tkt</td><td>26,770</td><td>#general, #aportaciones</td></tr><tr><td>3</td><td>TNT/Giygas</td><td>18,613</td><td>#general, #ctf</td></tr><tr><td>4</td><td>Jusepe</td><td>17,226</td><td>#general, #cybexplay</td></tr><tr><td>5</td><td>exo</td><td>16,181</td><td>#general, #comandos-bot</td></tr><tr><td>6</td><td>S0S4</td><td>14,939</td><td>#general, #cybexplay</td></tr><tr><td>7</td><td>Marduk</td><td>11,382</td><td>#cybexplay, #general</td></tr><tr><td>8</td><td>shivatisho</td><td>6,531</td><td>#general, #comandos-bot</td></tr><tr><td>9</td><td>templarByte</td><td>4,825</td><td>#general, #offtopic</td></tr><tr><td>10</td><td>k1m3rA</td><td>4,648</td><td>#cybexplay, #comandos-bot</td></tr><tr><td>11</td><td>mickilodeon</td><td>4,401</td><td>#general, #offtopic</td></tr><tr><td>12</td><td>!narco | r1p</td><td>4,378</td><td>#general, #comandos-bot</td></tr><tr><td>13</td><td>esnipet</td><td>4,077</td><td>#general, #comandos-bot</td></tr><tr><td>14</td><td>Unknown</td><td>4,038</td><td>#bienvenida</td></tr><tr><td>15</td><td>..Ruben..</td><td>3,692</td><td>#cybexplay, #general</td></tr></tbody></table></div>
+
+  <h3 class="sub-heading">Los perfiles</h3>
+
+<p class="body-text">Deleted User (41,682 mensajes). &quot;Deleted User&quot; es la etiqueta que Discord asigna a las cuentas eliminadas. Como varios miembros borraron sus cuentas a lo largo de los años, este número agrupa mensajes de distintas personas y no se puede atribuir a un solo usuario. Entre ellos estaban miembros activos desde los primeros días de la comunidad.</p>
+
+  <p class="body-text">tkt (26,770 mensajes). Creó el servidor en octubre de 2018 cuando estaba empezando en ciberseguridad. Se encargaba de las reglas, la moderación, y de organizar eventos cuando nadie más podía.</p>
+
+  <p class="body-text">TNT/Giygas (18,613 mensajes). El co-fundador técnico. Giygas fue el brazo ejecutor en los primeros tiempos. Organizó el primer CTF, reestructuró los canales del servidor, y dio una charla de Alphanumeric Shellcoding en BitUp 2020.</p>
+
+  <p class="body-text">Jusepe (17,226 mensajes). Estaba en todas partes: en general, en cybexplay, en comandos-bot. De esos miembros que hacen que un servidor no se sienta vacío.</p>
+
+  <p class="body-text">exo (16,181 mensajes). Nombrado MOD en octubre de 2019. Con más de 10.000 mensajes en #general, resolvía muchas dudas técnicas.</p>
+
+  <p class="body-text">S0S4 (14,939 mensajes). Activo en los tres grandes canales. El hashtag #freegarzola y el último &quot;Cybex vive&quot; siguen apareciendo en sus mensajes hasta 2025.</p>
+
+  <p class="body-text">Marduk (11,382 mensajes). El rey de Krunker. De sus mensajes, 11,129 están en #cybexplay. Es decir, el 97% de su actividad fue jugar. La gente se queda donde se divierte.</p>
+
+  <p class="body-text">shivatisho (6,531 mensajes). Uno de los primeros admins. Fue él quien escribió: &quot;Buscamos a gente que quiere aprender. Que no quiere rango, no quiere dinero, no quiere estar en los liderboards&quot;. Recomendaba labs de PortSwigger a la una de la mañana, co-organizó el CTF para RootedCON, y fue nominado a los European Cyber Security Blogger Awards en 2020.</p>
+
+  <p class="body-text">Y los demás: templarByte, que seguía escribiendo &quot;Cybex vive&quot; en 2024. k1m3rA, compañero de Marduk en Krunker. narco, que sorteaba GiftCards de HTB de su bolsillo y cuyas listas de máquinas OSCP-like eran muy útiles. Async/Xh4H, que alcanzó Omnisciente en HTB. kheaBro, presente desde el día uno. Garzola, dueño involuntario de #freegarzola. Razvi, que escribió &quot;Mucha suerte en nombre de todos a tkt, que en pocas horas se examina del OSCP&quot;. mickilodeon, el más activo en el canal de hardware. ..Ruben.., el tridente de Krunker junto a Marduk y k1m3rA.</p>
+
+  <h3 class="sub-heading">Los tres arquetipos</h3>
+  <p class="body-text">Si clasificamos a los top 30 usuarios por su canal más activo, emergen tres arquetipos:</p>
+  <ul class="bullet-list"><li>Los socialites (canal principal: #general): tkt, TNT/Giygas, exo, shivatisho, narco, Async, kheaBro... Estos miembros vivían en el chat general. Eran la conversación, el debate, la ayuda técnica.</li><li>Los gamers (canal principal: #cybexplay): Marduk, k1m3rA, ..Ruben.. Su contribución técnica era mínima pero su contribución social era enorme: eran los que hacían que el servidor se sintiera como un club, no como un aula.</li><li>Los híbridos (actividad repartida): Jusepe, S0S4, templarByte, mickilodeon. Participaban en lo técnico y en lo social. Eran el puente entre los dos mundos.</li></ul>
+
+  <p class="body-text">La salud de Cybex dependía del equilibrio entre estos tres grupos. Cuando los híbridos se fueron, el equilibrio se rompió y ambos mundos, el técnico y el social, se apagaron juntos.</p>
+</section>
+<section class="chapter" id="ch05">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x05</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">La curva de actividad: auge, cénit y declive</span>
+  </div>
+
+  <p class="body-text">La historia de Cybex contada en mensajes por año: subida rápida, pico, y caída lenta.</p>
+
+  <h3 class="sub-heading">Mensajes por año (excluyendo bots)</h3>
+  <div class="table-wrapper"><table><thead><tr><th>Año</th><th>Mensajes</th></tr></thead><tbody><tr><td>2018</td><td>2,599</td></tr><tr><td>2019</td><td>61,855</td></tr><tr><td>2020</td><td>145,955</td></tr><tr><td>2021</td><td>29,336</td></tr><tr><td>2022</td><td>8,893</td></tr><tr><td>2023</td><td>1,259</td></tr><tr><td>2024</td><td>251</td></tr><tr><td>2025</td><td>79</td></tr><tr><td>2026</td><td>5</td></tr></tbody></table></div>
+
+  <p class="body-text">El pico fue 2020 con 145,955 mensajes. Representan el 58% de toda la actividad histórica de Cybex concentrada en un solo año. No es casualidad que coincida con el COVID-19, pero atribuirlo solo a la pandemia sería injusto: 2019 fue el año de construcción que hizo posible la explosión de 2020.</p>
+
+  <h3 class="sub-heading">2019: La construcción (61,855 mensajes)</h3>
+  <p class="body-text">2019 es cuando Cybex dejó de ser un servidor de cuatro colegas y empezó a crecer. Se crean los canales temáticos, se organizan los primeros CTFs, se inaugura el blog, se establecen los roles de habilidades, y la comunidad pasa de decenas a cientos de miembros.</p>
+
+  <h3 class="sub-heading">2020: El cénit (145,955 mensajes)</h3>
+  <p class="body-text">Varios factores confluyeron: una comunidad madura que había construido su infraestructura social durante 2019, una pandemia que encerró a todo el mundo en casa, y un equipo de organizadores con energía para crear eventos.</p>
+
+  <div class="table-wrapper"><table><thead><tr><th>Mes</th><th>Mensajes</th></tr></thead><tbody><tr><td>Ene</td><td>4,198</td></tr><tr><td>Feb</td><td>3,786</td></tr><tr><td>Mar</td><td>4,190</td></tr><tr><td>Abr</td><td>9,163</td></tr><tr><td>May</td><td>16,410</td></tr><tr><td>Jun</td><td>14,234</td></tr><tr><td>Jul</td><td>46,086</td></tr><tr><td>Ago</td><td>14,200</td></tr><tr><td>Sep</td><td>13,058</td></tr><tr><td>Oct</td><td>8,782</td></tr><tr><td>Nov</td><td>7,340</td></tr><tr><td>Dic</td><td>4,508</td></tr></tbody></table></div>
+
+  <p class="body-text">Julio de 2020 fue el mes más activo de toda la historia de Cybex con 46,086 mensajes. Eso son unos 1.500 mensajes al día, o un mensaje cada minuto durante las horas activas.</p>
+
+  <h3 class="sub-heading">La curva completa: variación interanual</h3>
+  <div class="table-wrapper"><table><thead><tr><th>Año</th><th>Mensajes</th><th>Variación</th><th>% Cambio</th></tr></thead><tbody><tr><td>2018</td><td>2,599</td><td>—</td><td>—</td></tr><tr><td>2019</td><td>61,855</td><td>+59,256</td><td>+2280.0%</td></tr><tr><td>2020</td><td>145,955</td><td>+84,100</td><td>+136.0%</td></tr><tr><td>2021</td><td>29,336</td><td>-116,619</td><td>-79.9%</td></tr><tr><td>2022</td><td>8,893</td><td>-20,443</td><td>-69.7%</td></tr><tr><td>2023</td><td>1,259</td><td>-7,634</td><td>-85.8%</td></tr><tr><td>2024</td><td>251</td><td>-1,008</td><td>-80.1%</td></tr><tr><td>2025</td><td>79</td><td>-172</td><td>-68.5%</td></tr><tr><td>2026</td><td>5</td><td>-74</td><td>-93.7%</td></tr></tbody></table></div>
+
+  <h3 class="sub-heading">El efecto COVID</h3>
+  <p class="body-text">El COVID explica el 58% de toda la actividad de Cybex. El confinamiento en España comenzó el 14 de marzo de 2020. Abril salta a 9.163, más del doble que marzo.</p>
+
+  <p class="body-text">El verdadero pico fue mayo-julio. 16.410 + 14.234 + 46.086 = 76.730 mensajes en tres meses. El equivalente a toda la actividad de 2021, 2022 y 2023 combinadas.</p>
+
+  <ul class="bullet-list"><li>Tiempo libre masivo. La gente estaba en casa, con tiempo y con aburrimiento.</li><li>Necesidad de conexión social. Discord reemplazó al bar, al campus universitario.</li><li>Eventos intensivos. CybexCTF, CoronaCon, charlas, sesiones nocturnas. El calendario estaba lleno.</li><li>Crecimiento viral. De 500 a 1.000 miembros entre abril y junio.</li><li>Motivación profesional. Mucha gente usó el confinamiento para reinventarse.</li></ul>
+
+  <h3 class="sub-heading">2021-2023: El declive gradual</h3>
+  <p class="body-text">2021: 29,336 mensajes, una caída del 80% respecto a 2020. 2022: 8,893 mensajes (BB Sessions, Web Hacking Playground, RootedCON). 2023: 1,259 mensajes. El silencio.</p>
+
+  <h3 class="sub-heading">2024-2026: El eco</h3>
+  <p class="body-text">2024: 251 mensajes en todo el año. Uno de ellos, de templarByte en abril: &quot;Cybex vive&quot;. 2025: 79 mensajes, incluyendo un &quot;#freegarzola&quot; de S0S4 y la respuesta de Garzola. Los últimos ecos de una comunidad que se resiste a morir del todo.</p>
+</section>
+<section class="chapter" id="ch06">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x06</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">Los eventos: cuando Cybex salió del chat</span>
+  </div>
+
+  <p class="body-text">Los eventos sacaban a la gente del chat y los metían en voz: CTFs en directo, charlas, y red vs blue.</p>
+
+  <h3 class="sub-heading">CybexCTF: El Capture The Flag propio</h3>
+  <p class="body-text">El CybexCTF tuvo al menos tres ediciones. La primera fue conceptual: el VPS vulnerable de TNT/Giygas en marzo de 2019. La segunda fue el CybexCTF 2020, celebrado el 4 de abril. Ganador: mgp25. La tercera, CybexCTF 2021, fue la más documentada: retos de gatete, zenth7469, chum1ng0, plug y kheaBro. Del 8 al 12 de febrero. Ganador: juanan.</p>
+
+  <p class="body-text">El CybexCTF era la versión propia.</p>
+
+  <p class="body-text">s4vitar apareció en marzo de 2020 para montar un CTF con 300 competidores registrados. Y la máquina Cybox que tkt creó para las Jornadas de Ciberseguridad de la UPSA acabó publicándose en VulnHub.</p>
+
+  <h3 class="sub-heading">CybexCON: La conferencia</h3>
+  <p class="body-text">Anunciada el 10 de mayo de 2020, la CybexCON 2020 Online fue una conferencia online transmitida vía Twitch con charlas técnicas y un Call for Papers abierto. Se montó con Discord, Twitch, Google Forms y voluntad.</p>
+
+  <h3 class="sub-heading">HackNGo: Red vs Blue</h3>
+  <p class="body-text">El evento más ambicioso técnicamente. Anunciado por tkt el 30 de julio de 2020: una VPS vulnerable que el Red Team debía comprometer mientras el Blue Team desplegaba herramientas de detección para cazar a los atacantes. Se hizo gratis, con voluntarios.</p>
+
+  <h3 class="sub-heading">Eventos Nocturnos de Pentesting</h3>
+  <p class="body-text">Sesiones nocturnas donde la comunidad se juntaba para hacer pentesting en vivo. Directos hackeando máquinas vulnerables, análisis de malware de Windows en directo a las 22:00, talleres de ataques MitM en voz. El atractivo era hacerlo en directo y con gente al lado.</p>
+
+  <h3 class="sub-heading">RootedCON y el mundo real</h3>
+  <p class="body-text">La conexión con RootedCON fue importante. Se hicieron camisetas de Cybex. En 2022, la comunidad organizó una foto grupal y shivatisho invitaba a la discoteca después. Estos momentos presenciales (poner cara a un nick, compartir una cerveza con alguien con quien habías resuelto máquinas durante meses) eran lo que más unía al grupo.</p>
+
+  <h3 class="sub-heading">BB Sessions</h3>
+  <p class="body-text">Las Bug Bounty Sessions nacieron en agosto de 2022 como intento de reinventar la actividad. &quot;Prepara Burp Suite que en nada empezamos&quot;, decía tkt. Fueron quizás el último intento serio de organizar eventos regulares.</p>
+
+  <h3 class="sub-heading">El timeline emocional</h3>
+  <ul class="bullet-list"><li>2019: Esperanza y construcción. Todo es nuevo, todo es posible.</li><li>Primer semestre 2020: el pico. COVID + comunidad madura = mucha actividad.</li><li>Segundo semestre 2020: Consolidación. Eventos más grandes, más ambiciosos.</li><li>2021: Mantenimiento. Se siguen haciendo cosas, pero con menos fuerza.</li><li>2022: Últimos intentos. BB Sessions, Web Hacking Playground, RootedCON.</li><li>2023 en adelante: Silencio.</li></ul>
+
+  <p class="body-text">Todos creados por voluntarios, sin presupuesto, con herramientas gratuitas. Ninguno fue perfecto, pero funcionaron.</p>
+</section>
+<section class="chapter" id="ch07">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x07</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">El conocimiento: qué se enseñaba y qué se aprendía</span>
+  </div>
+
+  <p class="body-text">Cybex era un lugar de aprendizaje, pero no uno estructurado con módulos y exámenes. Era más bien un ecosistema donde se aprendía preguntando, respondiendo, y viendo cómo otros resolvían problemas.</p>
+
+  <h3 class="sub-heading">Los canales temáticos</h3>
+  <div class="table-wrapper"><table><thead><tr><th>Canal temático</th><th>Mensajes</th></tr></thead><tbody><tr><td>#programacion</td><td>5,180</td></tr><tr><td>#pentesting</td><td>4,664</td></tr><tr><td>#hardware</td><td>3,047</td></tr><tr><td>#networking</td><td>2,740</td></tr><tr><td>#web</td><td>2,341</td></tr><tr><td>#bounties</td><td>2,122</td></tr><tr><td>#otros</td><td>1,412</td></tr><tr><td>#criptografia</td><td>1,348</td></tr><tr><td>#reversing</td><td>1,115</td></tr><tr><td>#osint</td><td>1,051</td></tr><tr><td>#criptomonedas</td><td>945</td></tr><tr><td>#red-team</td><td>851</td></tr><tr><td>#certificaciones</td><td>806</td></tr><tr><td>#anonimato-y-privacidad</td><td>799</td></tr><tr><td>#lockpicking</td><td>760</td></tr></tbody></table></div>
+
+  <p class="body-text">La distribución cuenta una historia clara: #pentesting y #programacion lideran con diferencia. #hardware sorprende en tercera posición, impulsado por mickilodeon. #bounties representa la transición de &quot;aprender&quot; a &quot;profesionalizarse&quot;.</p>
+
+  <h3 class="sub-heading">El modelo de aprendizaje</h3>
+  <p class="body-text">El modelo destacaba por su naturaleza no estructurada pero sí canalizada. No había currículo ni evaluaciones, pero había estructura: canales temáticos para encontrar tu nicho, roles de habilidades para encontrar a quien preguntar, #aportaciones para encontrar recursos, y canales de voz para aprender en directo.</p>
+
+  <p class="body-text">La trayectoria típica del miembro de Cybex era algo así: llega al servidor, lee #info, hace preguntas básicas en #general, descubre HTB, empieza a resolver máquinas, pregunta en #pentesting cuando se atasca, participa en un CybexCTF, empieza a ayudar a los más nuevos, y eventualmente encuentra trabajo en el sector o pasa a bug bounty.</p>
+
+  <h3 class="sub-heading">Después de Cybex</h3>
+  <p class="body-text">Hay gente que pasó por Cybex y hoy trabaja en ciberseguridad. shivatisho fue nominado a premios europeos. TNT/Giygas dio su primera charla en BitUp. Varios miembros acabaron trabajando en el sector.</p>
+
+  <p class="body-text">Lo que queda de Cybex no son los mensajes. Es lo que la gente aprendió.</p>
+
+  <h3 class="sub-heading">Las herramientas y plataformas del ecosistema</h3>
+  <ul class="bullet-list"><li>HackTheBox: la plataforma de referencia. Había un equipo de Cybex en HTB.</li><li>PortSwigger Web Security Academy: recomendada por shivatisho para aprender web security.</li><li>TryHackMe: alternativa más accesible a HTB, especialmente para principiantes.</li><li>VulnHub: máquinas vulnerables para descargar y practicar offline. Cybox acabó ahí.</li><li>CTFtime: coordinación de CTFs externos en equipo.</li><li>Burp Suite: la herramienta de referencia en web hacking.</li></ul>
+
+  <p class="body-text">No es lo mismo hacer una máquina de HTB solo que hacerla mientras charlas en voz con compañeros.</p>
+</section>
+<section class="chapter" id="ch08">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x08</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">El lado humano: gaming, memes y lockpicking</span>
+  </div>
+
+  <p class="body-text">El dato que lo cambia todo: el segundo canal más activo de un servidor de ciberseguridad era un canal de gaming.</p>
+
+  <h3 class="sub-heading">CybexPlay: 56,664 mensajes de pura amistad</h3>
+  <p class="body-text">#cybexplay acumuló 56,664 mensajes. Más que todos los canales temáticos combinados. Y el juego rey era Krunker.io, un shooter pixelado que corría en el navegador y que se convirtió en la actividad social por defecto de la comunidad.</p>
+
+  <p class="body-text">Krunker triunfó porque era accesible (corría en cualquier navegador), era rápido (las partidas duraban minutos, perfecto para &quot;una rápida antes de seguir con la máquina de HTB&quot;), y era divertido en grupo.</p>
+
+  <p class="body-text">El canal se creó el 3 de julio de 2020, y los primeros mensajes son reveladores: tkt lo abre con &quot;Por aquí se pasarán los krunker y así&quot;, kheaBro responde &quot;Os reviento&quot;, y Jusepe inmediatamente acusa a khea de usar Tampermonkey (scripts para hacer trampas). En tres mensajes tienes el ADN de cybexplay: competitividad amistosa, humor, y la mentalidad hacker aplicada al gaming.</p>
+
+  <p class="body-text">Y esto importa. Porque revela la verdadera naturaleza de Cybex. Era una comunidad social con un componente de aprendizaje, no al revés. Las plataformas de aprendizaje mueren cuando la gente aprende lo que necesita. Las comunidades sociales sobreviven mientras la gente se siga divirtiendo junta.</p>
+
+  <h3 class="sub-heading">Memes Infosec: El humor como identidad</h3>
+  <p class="body-text">#memes-infosec con 3,536 mensajes era el termómetro cultural de la comunidad. Los emojis custom del servidor eran los jeroglíficos de la tribu: :chemita:, :busty:, :trollface:, :padentro:, :cybex:. Si no eras de Cybex, no tenían sentido. Si eras de Cybex, eran un idioma.</p>
+
+  <h3 class="sub-heading">Offtopic: Donde se era persona (8,470 mensajes)</h3>
+  <p class="body-text">#offtopic era el canal donde la gente dejaba de ser &quot;el de pentesting&quot; o &quot;el de reversing&quot; y simplemente era gente. Se hablaba de todo: música, universidad, trabajo, vida. Era el canal que más se parecía a un grupo de WhatsApp de amigos.</p>
+
+  <h3 class="sub-heading">Inside jokes y cultura interna</h3>
+  <p class="body-text">#freegarzola. Nadie recuerda exactamente cómo empezó. Y en enero de 2025, cuando el servidor llevaba meses prácticamente muerto, S0S4 apareció para escribir &quot;#freegarzola&quot; y Garzola respondió &quot;#freegarzola&quot;. </p>
+
+  <p class="body-text">&quot;Cybex vive&quot;. La frase que se repetía cada vez que alguien volvía al servidor después de una ausencia. templarByte la escribió en abril de 2024. Y de alguna forma funcionaba: Cybex seguía vivo porque alguien siempre aparecía a decir que lo estaba.</p>
+
+  <p class="body-text">El UNO por Netcat. En julio de 2020, pabheto propuso crear un juego de UNO que se jugara a través de Netcat en la terminal. Con rooms, captcha en ASCII art, y todo. Una idea que solo se le ocurre a un grupo de hackers aburridos a las 11 de la noche.</p>
+
+  <h3 class="sub-heading">Lockpicking: La metáfora perfecta</h3>
+  <p class="body-text">El canal de #lockpicking (760 mensajes) es un buen ejemplo del espíritu de Cybex: hackers digitales aprendiendo a abrir cerraduras físicas. </p>
+</section>
+<section class="chapter" id="ch09">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x09</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">El sistema de roles: gamificación orgánica</span>
+  </div>
+
+  <p class="body-text">Cybex desarrolló un sistema de roles que, sin pretenderlo, era un ejemplo de gamificación orgánica. No había un diseñador de UX detrás, no había un &quot;engagement framework&quot;. Había necesidades reales que se resolvían con las herramientas que Discord ofrecía.</p>
+
+  <h3 class="sub-heading">Los equipos: Red, Blue y Purple</h3>
+  <p class="body-text">La división en Red Team, Blue Team y Purple Team reflejaba las orientaciones profesionales. Red Team era mayoritario, Blue Team muchísimo más pequeño. Es la realidad del sector: la ofensiva atrae más que la defensiva, especialmente entre gente que está empezando.</p>
+
+  <h3 class="sub-heading">Las 17 categorías de habilidades</h3>
+  <p class="body-text">El sistema de roles de habilidades (implementado en agosto de 2019) permitía a los miembros etiquetarse con sus áreas de conocimiento: Networking, Sysadmin, Hardware, Windows, Linux, MacOS, Backend Dev, Frontend Dev, Mobile Dev, Pentesting, Forensics, Reversing, Criptografía, OSINT, IoT, Cloud, Malware Analysis.</p>
+
+  <p class="body-text">El sistema era elegante: te ponías el rol que te correspondía, y cuando alguien tenía una duda de networking, mencionaba @Networking y llegaba directamente a la gente que sabía del tema. Era Stack Overflow pero con menos karma, más cariño, y respuestas en español.</p>
+
+  <h3 class="sub-heading">Progresión de admins y roles especiales</h3>
+  <ul class="bullet-list"><li>Fundador: tkt (octubre 2018)</li><li>Primeros admins: TNT/Giygas, shivatisho (primeros meses de 2019)</li><li>Nuevos admins: Etnum y Deleted User (mayo 2019)</li><li>Nuevo MOD: exo (octubre 2019)</li><li>Contribuyentes: Async y Razvi (noviembre 2019)</li><li>Owner temporal: pabheto (mayo 2020, durante OSCP de tkt)</li><li>Nuevo MOD: Dot (agosto 2021)</li></ul>
+
+  <p class="body-text">No había proceso de selección formal ni elecciones. Era meritocracia pura: si contribuías consistentemente y eras de confianza, eventualmente te ofrecían el rol.</p>
+
+  <h3 class="sub-heading">Los bots como infraestructura social</h3>
+  <p class="body-text">Cybex tenía seis bots: MEE6 (niveles y moderación), Dank Memer (humor), Rythm (música en canales de voz), The Hacker News (noticias automáticas), Blog de Cybex (actualizaciones del blog), y Hack The Box (integración con la plataforma). Los bots cumplían funciones que en una comunidad física requerirían personas.</p>
+</section>
+<section class="chapter" id="ch0a">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x0A</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">La moderación: mantener el barco a flote</span>
+  </div>
+
+  <p class="body-text">Moderar una comunidad de hacking en español es como ser guardia de seguridad en un congreso de cerrajeros: la gente que tienes que vigilar es literalmente experta en saltarse controles. Y sin embargo, la moderación en Cybex funcionó durante años, con un equipo pequeño y reglas simples.</p>
+
+  <h3 class="sub-heading">Deleted User en el ranking</h3>
+  <p class="body-text">&quot;Deleted User&quot; aparece con 41,682 mensajes en el ranking. Es el nombre que Discord asigna a cuentas eliminadas. Bajo esa etiqueta se agrupan varios usuarios que borraron sus cuentas a lo largo de los años, así que la cifra no corresponde a una sola persona. El contenido sobrevive al autor, pero sin el autor pierde contexto.</p>
+
+  <h3 class="sub-heading">Filosofía de moderación</h3>
+  <p class="body-text">La moderación seguía una filosofía de intervención mínima. Las 10 reglas eran el marco, y mientras no se cruzaran esas líneas, la gente era libre. No había policía del tono, no había moderación excesiva de contenido.</p>
+
+  <p class="body-text">En julio de 2021, el servidor sufrió una invasión de bots que enviaban mensajes privados con enlaces maliciosos. tkt anunció el problema, el equipo baneó bots, y se implementó un captcha. La respuesta fue rápida y transparente.</p>
+
+  <h3 class="sub-heading">El coste invisible de la moderación</h3>
+  <p class="body-text">Lo que no se ve en los datos es el coste emocional y temporal. Los admins y mods eran voluntarios que dedicaban su tiempo libre a mantener el servidor: revisaban reportes, baneaban trolls, respondían quejas, mediaban en conflictos, organizaban eventos. Todo sin compensación económica.</p>
+
+  <p class="body-text">Este trabajo invisible es probablemente la razón principal por la que las comunidades voluntarias tienen una vida útil limitada. La energía de los voluntarios no es infinita, y cuando se agota, la comunidad se resiente.</p>
+</section>
+<section class="chapter" id="ch0b">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x0B</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">Por qué murió (y por qué no murió del todo)</span>
+  </div>
+
+  <p class="body-text">Cybex no murió de un infarto, murió de envejecimiento. Lentamente, naturalmente, y sin que nadie tuviera la culpa. La curva de actividad ya la hemos visto en el capítulo anterior. Aquí toca analizar las causas.</p>
+
+  <h3 class="sub-heading">Las causas reales</h3>
+  <ul class="bullet-list"><li>El ciclo de vida natural. Las comunidades online tienen una vida útil. Nacen del entusiasmo, crecen, maduran, y decaen cuando los fundadores pasan a otros proyectos. Cybex siguió este patrón al milímetro.</li><li>La gente creció profesionalmente. Paradójicamente, un éxito. Mucha gente que llegó para aprender acabó trabajando en ciberseguridad. Cuando trabajas 8 horas al día en seguridad, las ganas de pasar tus tardes en un Discord de seguridad disminuyen.</li><li>El efecto post-COVID. El confinamiento fue gasolina para las comunidades online. Cuando el mundo se reabrió, la gente volvió a tener vida fuera de la pantalla.</li><li>Fatiga del moderador/organizador. Mantener una comunidad es un trabajo no remunerado que requiere constancia. Es insostenible a largo plazo.</li><li>Fragmentación del ecosistema. Más servidores de Discord, más canales de Telegram, más comunidades especializadas. Cybex ya no era &quot;el servidor&quot;: era &quot;un servidor más&quot;.</li><li>La inercia de Discord. Un servidor sin actividad se retroalimenta negativamente: entras, ves que nadie ha escrito en días, y te vas.</li></ul>
+
+  <h3 class="sub-heading">Por qué no murió del todo</h3>
+  <p class="body-text">Pero Cybex no está del todo muerto. &quot;Cybex vive&quot; se sigue diciendo. En abril de 2024, templarByte aparece y lo escribe. En enero de 2025, S0S4 y Garzola se intercambian un &quot;#freegarzola&quot;. Estos mensajes son latidos: débiles, espaciados, pero presentes.</p>
+
+  <p class="body-text">Lo que la gente aprendió aquí no desapareció con el servidor. Las amistades tampoco.</p>
+
+  <p class="body-text">Cybex vive en la gente que pasó por allí.</p>
+
+  <p class="body-text">Para poner el ciclo de vida en perspectiva: la mayoría de servidores de Discord mueren en los primeros 3 meses. Cybex tuvo actividad significativa durante 5 años completos. Para una comunidad sin financiación, sin equipo profesional, y sin modelo de negocio, eso no es poco. El declive no fue un fracaso, es lo que pasa con todas las comunidades.</p>
+</section>
+<section class="chapter" id="ch0c">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x0C</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">Lecciones para construir una comunidad: el playbook de Cybex</span>
+  </div>
+
+  <p class="body-text">Si alguien quisiera construir algo parecido a Cybex, ¿qué lecciones debería llevarse? Aquí van, destiladas de 270MB de evidencia empírica y cinco años de historia.</p>
+
+  <h3 class="sub-heading">Lo que funcionó (y hay que replicar)</h3>
+  <ul class="bullet-list"><li>La mezcla aprendizaje + diversión. El insight más importante del análisis. #cybexplay con sus 56.000+ mensajes demuestra que la gente no se queda en una comunidad solo por el contenido técnico, se queda porque se divierte, porque tiene amigos. Cualquier comunidad nueva necesita un espacio de ocio desde el día uno. No como afterthought, como pilar.</li><li>El foco en español. En 2018 y en 2026 sigue habiendo un déficit de comunidades de ciberseguridad de calidad en español. La propuesta de valor sigue siendo válida.</li><li>Eventos como pegamento social. CybexCTF, CybexCON, eventos nocturnos, BB Sessions. Estos momentos compartidos convierten una colección de usuarios en una comunidad. Los eventos no tienen que ser perfectos, tienen que ser regulares y divertidos.</li><li>Mentoría implícita. El modelo donde los más experimentados ayudaban a los nuevos de forma natural (no forzada, no programática) funcionaba muy bien. Solo hace falta un espacio donde preguntar no dé vergüenza.</li><li>La regla del &quot;SPAM sí, sin lucro&quot;. Permitir que la gente comparta su contenido sin monetización mantiene el espíritu colaborativo.</li><li>La distinción HACKER ≠ CIBERDELINCUENTE. Crea un filtro de entrada que atrae al público correcto.</li><li>Canales de voz activos. Las sesiones resolviendo máquinas, dando charlas, analizando malware. Ahí es donde más se aprendía.</li></ul>
+
+  <h3 class="sub-heading">Lo que habría que hacer diferente</h3>
+  <ul class="bullet-list"><li>Plan de sucesión. Una comunidad no puede depender de un núcleo pequeño de personas. Hacen falta mecanismos para renovar liderazgo: rotación de organizadores, delegación real de responsabilidades.</li><li>Documentación del conocimiento. Miles de respuestas técnicas excelentes se perdieron en el scroll infinito de Discord. Un wiki o blog curado habría preservado valor más allá de la conversación efímera.</li><li>Menos canales, más foco. 65 canales es demasiado. Mejor 15-20 canales activos que 65 donde 40 son fantasmas.</li><li>Métricas de salud comunitaria. Sin datos, no sabes que estás decayendo hasta que es tarde. Un dashboard simple con mensajes/día, usuarios activos/semana, y nuevos miembros/mes permite reaccionar a tiempo.</li><li>Diversificación de plataforma. Discord es genial para comunidad en tiempo real, pero pésimo para preservar conocimiento. Complementar con un foro o wiki donde el contenido valioso sobreviva al chat.</li><li>Monetización sostenible (sin romper el espíritu). El burnout del voluntariado fue una causa real del declive. Un modelo de patrocinio podría financiar premios para CTFs e infraestructura sin romper la esencia.</li></ul>
+
+  <h3 class="sub-heading">Checklist para una comunidad nueva</h3>
+  <div class="checklist"><div class="checklist-title">Antes de lanzar:</div><ul><li>Definir las 5-8 reglas fundamentales (no más). Incluir la distinción hacker/ciberdelincuente.</li><li>Crear 10-15 canales máximo (general, offtopic, gaming, aportaciones, y 6-8 temáticos).</li><li>Tener un equipo fundador de 3-5 personas comprometidas a estar activas las primeras semanas.</li><li>Configurar bots esenciales: moderación automática, bienvenida, niveles.</li><li>Preparar el primer evento (un CTF pequeño, una sesión de voz, algo tangible).</li></ul></div>
+  <div class="checklist"><div class="checklist-title">Primer mes:</div><ul><li>Actividad diaria en #general por parte del equipo fundador. Nada mata más un servidor que el silencio.</li><li>Primer evento dentro de las primeras 2 semanas.</li><li>Canal de gaming activo desde el día uno.</li><li>Invitaciones personales a gente del sector.</li></ul></div>
+  <div class="checklist"><div class="checklist-title">Primeros 6 meses:</div><ul><li>Evento mensual mínimo (CTF, charla, sesión de voz, bug bounty session).</li><li>Identificar y empoderar a los miembros más activos (roles de mod/contribuyente).</li><li>Empezar a documentar el conocimiento en un formato duradero (wiki, blog).</li><li>Presencia externa: Twitter/X del servidor, participación en eventos del sector.</li></ul></div>
+  <div class="checklist"><div class="checklist-title">Sostenibilidad (1+ año):</div><ul><li>Rotación de organizadores de eventos. Nunca que una persona cargue con todo.</li><li>Canales de feedback activos y respuesta a sugerencias.</li><li>Renovación periódica de contenido y estructura.</li><li>Plan B para cuando el fundador necesite un descanso.</li></ul></div>
+
+  <h3 class="sub-heading">El ingrediente que no se puede replicar</h3>
+  <p class="body-text">Todo lo anterior se puede planificar. Lo que no se puede fabricar es el timing. Cybex nació en el momento justo, cuando la ciberseguridad estaba explotando en España, cuando Discord estaba creciendo, cuando no había competencia real en español. Y maduró en el momento justo. El COVID amplificó todo lo que ya funcionaba.</p>
+
+  <p class="body-text">Las bases son sólidas: gente apasionada, espacio seguro, mezcla de aprendizaje y diversión, eventos regulares, y español como idioma.</p>
+</section>
+<section class="chapter" id="ch0d">
+  <div class="chapter-header">
+    <span class="chapter-hex">0x0D</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">Epílogo: para los que pasaron por aquí</span>
+  </div>
+
+  <p class="body-text">Para las más de 2.000 personas que pasaron por Cybex en algún momento entre octubre de 2018 y el silencio gradual de 2024-2026: gracias.</p>
+
+  <p class="body-text">Gracias a los que escribieron miles de mensajes y a los que escribieron dos. A los que montaron CTFs, a los que enseñaron, a los que solo leyeron. </p>
+
+  <p class="body-text">Gracias a TNT/Giygas por montar el primer CTF y reestructurar los canales. A shivatisho por recomendar labs de PortSwigger a la una de la mañana. A Jusepe y S0S4 por estar siempre ahí. A Marduk, el rey de Krunker. A exo por moderar. A narco por sortear GiftCards de HTB de su propio bolsillo. A Async por llegar a Omnisciente en HTB. A kheaBro por estar desde el día uno con su &quot;Me cago en cristo&quot;. A Garzola, por dar origen a #freegarzola. A Razvi, por aquel mensaje de apoyo cuando tkt se examinaba del OSCP. A Etnum, Dot, j0moz4, templarByte, y a todos los demás.</p>
+
+  <p class="body-text">Cybex fue un sitio donde aprender hacking en compañía. Compartir un writeup, echar unas partidas de Krunker después de horas de CTF, montar eventos con cero presupuesto.</p>
+
+  <p class="body-text">Esta web es una forma de decir que aquello existió y que para mucha gente fue importante.</p>
+
+  <p class="body-text">A los que seguís en ciberseguridad: algo de lo que sabéis lo aprendisteis ahí.</p>
+
+  <p class="body-text">Los servidores de Discord se silencian, las cuentas se borran, los mensajes se pierden. Esta web es para que no se olvide.</p>
+
+<p class="body-text">Era un espacio donde gente de España, México, Argentina, Colombia, Chile y una docena de países más se juntaban a aprender, jugar y crecer juntos. Un servidor de Discord que durante unos años fue el sitio donde mucha gente se sentía a gusto.</p>
+
+  <p class="body-text" style="text-align:center; margin-top:40px;">
+    <span style="color:#00ff41; font-size:20px; font-weight:700;">Cybex vive.</span>
+  </p>
+  <p style="text-align:right; color:#8b949e; font-style:italic; font-size:13px; margin-top:16px;">tkt y la comunidad de Cybex, agosto 2026</p>
+</section>
+<section class="chapter" id="annexes">
+  <div class="chapter-header">
+    <span class="chapter-hex">0xA0</span>
+    <span class="chapter-sep">—</span>
+    <span class="chapter-title">Anexos</span>
+  </div>
+
+  <div class="annex-toggle">Anexo A: Los 62 canales del servidor (lista completa)</div>
+  <div class="annex-content">
+    <div class="table-wrapper"><table><thead><tr><th>Canal</th><th>Categoría</th><th>Mensajes</th></tr></thead><tbody><tr><td>#cybexplay</td><td>Canales de chat</td><td>56,664</td></tr><tr><td>#comandos-bot</td><td>Canales de chat</td><td>22,319</td></tr><tr><td>#noticias</td><td>Canales informativos</td><td>9,236</td></tr><tr><td>#offtopic</td><td>Canales de chat</td><td>8,470</td></tr><tr><td>#programacion</td><td>Tematicas</td><td>5,180</td></tr><tr><td>#pentesting</td><td>Tematicas</td><td>4,664</td></tr><tr><td>#bienvenida</td><td>Canales informativos</td><td>4,201</td></tr><tr><td>#aportaciones</td><td>Canales de chat</td><td>4,171</td></tr><tr><td>#memes-infosec</td><td>Canales de chat</td><td>3,536</td></tr><tr><td>#hardware</td><td>Tematicas</td><td>3,047</td></tr><tr><td>#cybexctf</td><td>Canales de chat</td><td>2,960</td></tr><tr><td>#ctf</td><td>Canales de chat</td><td>2,921</td></tr><tr><td>#networking</td><td>Tematicas</td><td>2,740</td></tr><tr><td>#web</td><td>Tematicas</td><td>2,341</td></tr><tr><td>#bounties</td><td>Tematicas</td><td>2,122</td></tr><tr><td>#rootedcon</td><td>Canales de chat</td><td>1,491</td></tr><tr><td>#otros</td><td>Tematicas</td><td>1,412</td></tr><tr><td>#criptografia</td><td>Tematicas</td><td>1,348</td></tr><tr><td>#reversing</td><td>Tematicas</td><td>1,115</td></tr><tr><td>#osint</td><td>Tematicas</td><td>1,051</td></tr><tr><td>#criptomonedas</td><td>Tematicas</td><td>945</td></tr><tr><td>#ideas-cybexianas</td><td>Canales de chat</td><td>927</td></tr><tr><td>#red-team</td><td>Tematicas</td><td>851</td></tr><tr><td>#certificaciones</td><td>Tematicas</td><td>806</td></tr><tr><td>#anonimato-y-privacidad</td><td>Tematicas</td><td>799</td></tr><tr><td>#lockpicking</td><td>Tematicas</td><td>760</td></tr><tr><td>#evento-nocturno-pentesting</td><td>Canales de chat</td><td>725</td></tr><tr><td>#sysadmin</td><td>Tematicas</td><td>707</td></tr><tr><td>#malware-analysis</td><td>Tematicas</td><td>501</td></tr><tr><td>#mobile</td><td>Tematicas</td><td>444</td></tr><tr><td>#forensics</td><td>Tematicas</td><td>403</td></tr><tr><td>#blue-team</td><td>Tematicas</td><td>349</td></tr><tr><td>#cybexdebate</td><td>Canales de chat</td><td>245</td></tr><tr><td>#conferencias</td><td>Canales informativos</td><td>244</td></tr><tr><td>#pwn</td><td>Tematicas</td><td>225</td></tr><tr><td>#evento-hackngo</td><td>concursos _ eventos</td><td>225</td></tr><tr><td>#ofertas-de-empleo</td><td>Tematicas</td><td>164</td></tr><tr><td>#ingenieria-social</td><td>Tematicas</td><td>158</td></tr><tr><td>#cybexcon</td><td>Canales de chat</td><td>137</td></tr><tr><td>#anuncios</td><td>Canales informativos</td><td>127</td></tr><tr><td>#cloud</td><td>Tematicas</td><td>127</td></tr><tr><td>#iot</td><td>Tematicas</td><td>118</td></tr><tr><td>#cybexrecon</td><td>Canales de chat</td><td>104</td></tr><tr><td>#general</td><td>Canales de voz</td><td>29</td></tr><tr><td>#solicitar-roles</td><td>solicitudes</td><td>10</td></tr><tr><td>#general-2</td><td>Canales de voz</td><td>5</td></tr><tr><td>#info</td><td>Canales informativos</td><td>5</td></tr><tr><td>#normas</td><td>Canales informativos</td><td>2</td></tr><tr><td>#habilidades</td><td>solicitudes</td><td>2</td></tr><tr><td>#que-es-cybex</td><td>Canales informativos</td><td>1</td></tr><tr><td>#general-privado</td><td>CYBEXCTF</td><td>0</td></tr><tr><td>#voz-privado</td><td>CYBEXCTF</td><td>0</td></tr><tr><td>#bb_sessions</td><td>Canales de voz</td><td>0</td></tr><tr><td>#htb-team</td><td>Canales de voz</td><td>0</td></tr><tr><td>#imagenes</td><td>Canales de chat</td><td>0</td></tr><tr><td>#moderacion</td><td>Canales de chat</td><td>0</td></tr><tr><td>#admins</td><td>Canales de voz</td><td>0</td></tr><tr><td>#afk</td><td>Canales de voz</td><td>0</td></tr><tr><td>#clases</td><td>Canales de voz</td><td>0</td></tr><tr><td>#maquinas</td><td>Canales de voz</td><td>0</td></tr><tr><td>#musica</td><td>Canales de voz</td><td>0</td></tr><tr><td>#pedir-rol-habilidades</td><td>solicitudes</td><td>0</td></tr></tbody></table></div>
+  </div>
+
+  <div class="annex-toggle">Anexo B: Top 50 contribuidores (ranking completo)</div>
+  <div class="annex-content">
+    <div class="table-wrapper"><table><thead><tr><th>#</th><th>Usuario</th><th>Mensajes</th><th>Canales principales</th></tr></thead><tbody><tr><td>1</td><td>Deleted User</td><td>41,682</td><td>#general, #cybexplay</td></tr><tr><td>2</td><td>tkt</td><td>26,770</td><td>#general, #aportaciones</td></tr><tr><td>3</td><td>TNT/Giygas</td><td>18,613</td><td>#general, #ctf</td></tr><tr><td>4</td><td>Jusepe</td><td>17,226</td><td>#general, #cybexplay</td></tr><tr><td>5</td><td>exo</td><td>16,181</td><td>#general, #comandos-bot</td></tr><tr><td>6</td><td>S0S4</td><td>14,939</td><td>#general, #cybexplay</td></tr><tr><td>7</td><td>Marduk</td><td>11,382</td><td>#cybexplay, #general</td></tr><tr><td>8</td><td>shivatisho</td><td>6,531</td><td>#general, #comandos-bot</td></tr><tr><td>9</td><td>templarByte</td><td>4,825</td><td>#general, #offtopic</td></tr><tr><td>10</td><td>k1m3rA</td><td>4,648</td><td>#cybexplay, #comandos-bot</td></tr><tr><td>11</td><td>mickilodeon</td><td>4,401</td><td>#general, #offtopic</td></tr><tr><td>12</td><td>!narco | r1p</td><td>4,378</td><td>#general, #comandos-bot</td></tr><tr><td>13</td><td>esnipet</td><td>4,077</td><td>#general, #comandos-bot</td></tr><tr><td>14</td><td>Unknown</td><td>4,038</td><td>#bienvenida</td></tr><tr><td>15</td><td>..Ruben..</td><td>3,692</td><td>#cybexplay, #general</td></tr><tr><td>16</td><td>kheaBro (El músico de Cybex)</td><td>3,668</td><td>#general, #osint</td></tr><tr><td>17</td><td>alvaroo</td><td>3,595</td><td>#general, #offtopic</td></tr><tr><td>18</td><td>Asyc - Xh4H</td><td>3,466</td><td>#general, #memes-infosec</td></tr><tr><td>19</td><td>Jorge</td><td>3,137</td><td>#general, #cybexplay</td></tr><tr><td>20</td><td>zenth7469</td><td>2,901</td><td>#general, #comandos-bot</td></tr><tr><td>21</td><td>Razvi</td><td>2,714</td><td>#general, #programacion</td></tr><tr><td>22</td><td>Asteriscos</td><td>2,612</td><td>#general, #ctf</td></tr><tr><td>23</td><td>Etnum</td><td>2,182</td><td>#general, #ctf</td></tr><tr><td>24</td><td>Garzola #ROADTOPTP/loquesurja</td><td>2,103</td><td>#general, #offtopic</td></tr><tr><td>25</td><td>Dot</td><td>1,936</td><td>#general, #comandos-bot</td></tr><tr><td>26</td><td>Luis-PlusUltra</td><td>1,777</td><td>#general, #offtopic</td></tr><tr><td>27</td><td>plug</td><td>1,707</td><td>#general, #offtopic</td></tr><tr><td>28</td><td>4ucch</td><td>1,673</td><td>#general, #programacion</td></tr><tr><td>29</td><td>_L_</td><td>1,439</td><td>#general, #offtopic</td></tr><tr><td>30</td><td>Sh3ll</td><td>1,393</td><td>#general, #aportaciones</td></tr><tr><td>31</td><td>Moch.</td><td>1,030</td><td>#general</td></tr><tr><td>32</td><td>j0moz4</td><td>1,008</td><td>#general, #comandos-bot</td></tr><tr><td>33</td><td>Mecanico</td><td>980</td><td>#cybexplay, #comandos-bot</td></tr><tr><td>34</td><td>s4vitar</td><td>893</td><td>#general, #aportaciones</td></tr><tr><td>35</td><td>N0xi0us</td><td>740</td><td>#general, #bounties</td></tr><tr><td>36</td><td>Larry Capija</td><td>729</td><td>#cybexplay, #general</td></tr><tr><td>37</td><td>DeemGoose</td><td>691</td><td>#general, #cybexplay</td></tr><tr><td>38</td><td>origenes</td><td>603</td><td>#general, #offtopic</td></tr><tr><td>39</td><td>gatete</td><td>553</td><td>#general, #lockpicking</td></tr><tr><td>40</td><td>alvaro</td><td>547</td><td>#general, #offtopic</td></tr><tr><td>41</td><td>HansMoleman</td><td>529</td><td>#general, #comandos-bot</td></tr><tr><td>42</td><td>luk</td><td>526</td><td>#general, #memes-infosec</td></tr><tr><td>43</td><td>toxic</td><td>521</td><td>#general, #pentesting</td></tr><tr><td>44</td><td>danihack2000</td><td>519</td><td>#general, #offtopic</td></tr><tr><td>45</td><td>s4dbrd</td><td>500</td><td>#general, #offtopic</td></tr><tr><td>46</td><td>sanz_sual</td><td>482</td><td>#pentesting, #web</td></tr><tr><td>47</td><td>eduu</td><td>468</td><td>#general, #comandos-bot</td></tr><tr><td>48</td><td>Mecánico</td><td>464</td><td>#comandos-bot, #general</td></tr><tr><td>49</td><td>jak0x</td><td>410</td><td>#general, #networking</td></tr><tr><td>50</td><td>Sobredosis</td><td>407</td><td>#general</td></tr></tbody></table></div>
+  </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-cybex">Cybex vive.</div>
+      <p class="footer-text">
+        254,450 mensajes &middot; 62 canales &middot; 2018&ndash;2023
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
